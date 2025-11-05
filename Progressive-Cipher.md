@@ -1,0 +1,1 @@
+Can't be this, but it's kind of interesting in being something that is perfectly isomorphic but not GAK.
