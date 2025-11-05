@@ -1,0 +1,1 @@
+In the last three messages (East 4, West 4, East 5), primarily in East 4 and East 5, in the shared section near the beginning of these messages, there are a few short desyncs of a few characters. We call this the stutter section.
