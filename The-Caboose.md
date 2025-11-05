@@ -1,0 +1,1 @@
+In the second and third message (West 1 and East 2), the long isomorphs either have or don't have a space of two characters before another short gap pattern. We call this section of two characters (added to one message's repeated isomorph words but not the other's) the caboose.
