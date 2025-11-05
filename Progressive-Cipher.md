@@ -1,1 +1,1 @@
-Can't be this, but it's kind of interesting in being something that is perfectly isomorphic but not GAK.
+Can't be this, but it's kind of interesting in being something that is [[perfectly isomorphic|Perfect Isomorphism]] but not [[GAK|Group Autokey (GAK)]].
