@@ -1,0 +1,1 @@
+A general implementation of Group Autokey (GAK) with a convenient physical interpretation.
