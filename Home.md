@@ -10,6 +10,7 @@ Recommended starting points (though note these are still WIP):
 - [[Trigrams]] and [[Reading Orders]] if you still don't know how eyes translate into numbers
 - [[Substitution Cipher]] for an overview of why the eyes can't be a monoalphabetic substitution cipher, and what kinds of substitution ciphers they can be
 - [[Isomorphs (Gap Patterns)]] for the main unusual property the eyes have which has helped us narrow things down a lot
+- [[Message Features]] for the key properties/features of the messages which will be useful for narrowing things down
 - [[Isomorphic Cipher Hierarchy]] for the final result of the chain of steps that led toward creating ciphers that reproduce all the properties of the eyes
 
 Despite this, the eyes still aren't solved yet! It's a hard puzzle!
