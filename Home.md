@@ -20,3 +20,30 @@ Our current best guess is that the eyes use something equivalent to a [[group au
 The bad news is that there are a lot of possible ways of shuffling a deck this large, and we don't know how large the plaintext alphabet is (so how many distinct shuffles we would need to determine), and we also don't even know the language of the plaintext. The good news is that there is some evidence that the content of the eye messages narrows the options down to deck permutations which are "not too complicated".
 
 In any case, we could still use some help.
+
+Messing around with the idea of a graph of the wiki structure... Felt fun, might delete later because it will probably end up being too hard to follow.
+(Plus generating it manually is kind of silly)
+
+```mermaid
+graph TD
+  Generation-->SharedSections
+  SharedSections<-->MessageStarts
+  SharedSections-->Trigrams
+  MessageStarts-->Trigrams
+  Trigrams<-->ReadingOrders
+  NoDoubles-->Isomorphs
+  NoDoubles-->ReadingOrders
+  FrequencyAnalysis-->ReadingOrders
+  FrequencyAnalysis-->Trigrams
+  FrequencyAnalysis-->Isomorphs
+  Groups
+  click Generation "https://github.com/Lymm37/eye-messages/wiki/Generation"
+  click SharedSections "https://github.com/Lymm37/eye-messages/wiki/Shared-Sections"
+  click MessageStarts "https://github.com/Lymm37/eye-messages/wiki/Message-Starts"
+  click Trigrams "https://github.com/Lymm37/eye-messages/wiki/Trigrams"
+  click ReadingOrders "https://github.com/Lymm37/eye-messages/wiki/Reading-Orders"
+  click NoDoubles "https://github.com/Lymm37/eye-messages/wiki/No-Doubles"
+  click Isomorphs "https://github.com/Lymm37/eye-messages/wiki/Isomorphs-%28Gap-Patterns%29"
+  click FrequencyAnalysis "https://github.com/Lymm37/eye-messages/wiki/Frequency-Analysis"
+  click Groups "https://github.com/Lymm37/eye-messages/wiki/Groups"
+```
