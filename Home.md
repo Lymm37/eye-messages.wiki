@@ -14,7 +14,7 @@ Recommended starting points (though note these are still WIP):
 
 Despite this, the eyes still aren't solved yet! It's a hard puzzle!
 
-Our current best guess is that the eyes use something equivalent to a [[group autokey (GAK)|Group Autokey (GAK)]] cipher, with the underlying group being the [[symmetric group|Symmetric Group (All Permutations)]] $S_{83}$, consisting of all permutations of an alphabet of 83 symbols. The most likely implementation of this used by Petri was some kind of [[deck cipher|Deck Cipher]], where there is a deck of 83 labeled cards where each plaintext letter causes the deck to get shuffled in a particular way.
+Our current best guess is that the eyes use something equivalent to a [[group autokey (GAK)|Group Autokey (GAK)]] cipher, with the underlying [[group|Groups]] being the [[symmetric group|Symmetric Group (All Permutations)]] $S_{83}$, consisting of all [[permutations|Permutations]] of an alphabet of 83 symbols. The most likely implementation of this used by Petri was some kind of [[deck cipher|Deck Cipher]], where there is a deck of 83 labeled cards where each plaintext letter causes the deck to get shuffled in a particular way.
 
 The bad news is that there are a lot of possible ways of shuffling a deck this large, and we don't know how large the plaintext alphabet is (so how many distinct shuffles we would need to determine), and we also don't even know the language of the plaintext. The good news is that there is some evidence that the content of the eye messages narrows the options down to deck permutations which are "not too complicated".
 
