@@ -14,7 +14,7 @@ There are 5 messages in the East PW and 4 in the West PW. They come in paired po
 They also appear in NG+, but their positions can change a bit compared to the NG positions for a given seed because of the difference in the world size and biomes.
 
 The canonical ordering of the eye messages was found by reverse engineering how they are generated, where each message has an index from 0-8. They are drawn in East/West pairs, so the order is East 1, West 1, East 2, West 2, East 3, West 3, East 4, West 4, East 5.
-There are really only 9 messages, according to the code. Some people think there could be a 10th message in the West PW to match East 5, but there's not really any evidence for this, and shared sections show the plaintext content of the messages is actually explained better as three groups of three messages. The shared content also aligns with the order that was found from the code.
+There are really only 9 messages, according to the code. Some people think there could be a 10th message in the West PW to match East 5, but there's not really any evidence for this, and [[shared sections|Shared Sections]] show the plaintext content of the messages is actually explained better as three groups of three messages. The shared content also aligns with the order that was found from the code.
 
 We have several equivalent implementations of the eye message placement algorithm, in the form of a [script](https://gitlab.com/realgonzogames/lymms-binoculars) (if you want to search for particular positions by seed) and a [web app](https://chillie-ilya.github.io/lymms-binoculars-web/) (if you want to see where the eyes are in your current seed).
 
