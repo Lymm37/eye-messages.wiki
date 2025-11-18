@@ -15,11 +15,12 @@ Recommended starting points (though note these are still WIP):
 
 Despite this, the eyes still aren't solved yet! It's a hard puzzle!
 
-Our current best guess is that the eyes use something equivalent to a [[group autokey (GAK)|Group Autokey (GAK)]] cipher, with the underlying [[group|Groups]] being the [[symmetric group|Symmetric Group (All Permutations)]] $S_{83}$, consisting of all [[permutations|Permutations]] of an alphabet of 83 symbols. The most likely implementation of this used by Petri was some kind of [[deck cipher|Deck Cipher]], where there is a deck of 83 labeled cards where each plaintext letter causes the deck to get shuffled in a particular way.
+Assuming the eyes are [[perfectly isomorphic|Perfect Isomorphism]], our current best guess is that the eyes use something equivalent to a [[group autokey (GAK)|Group Autokey (GAK)]] cipher, with the underlying [[group|Groups]] being the [[symmetric group|Symmetric Group (All Permutations)]] $S_{83}$, consisting of all [[permutations|Permutations]] of an alphabet of 83 symbols. The most likely implementation of this used by Petri was some kind of [[deck cipher|Deck Cipher]], where there is a deck of 83 labeled cards where each plaintext letter causes the deck to get shuffled in a particular way.
 
 The bad news is that there are a lot of possible ways of shuffling a deck this large, and we don't know how large the plaintext alphabet is (so how many distinct shuffles we would need to determine), and we also don't even know the language of the plaintext. The good news is that there is some evidence that the content of the eye messages narrows the options down to deck permutations which are "not too complicated".
 
-In any case, we could still use some help.
+Alternatively, if the eyes are not perfectly isomorphic, the space of possibilities is still somewhat unknown. We don't know how to categorize imperfectly isomorphic ciphers. Based on how many long isomorphs there are without any inconsistencies, it seems like if the cipher is not perfectly isomorphic, then it is at least very close. We could use help coming up with new ideas for ciphers which produce imperfect isomorphs.
+
 
 Messing around with the idea of a graph of the wiki structure... Felt fun, might delete later because it will probably end up being too hard to follow.
 (Plus generating it manually is kind of silly)
