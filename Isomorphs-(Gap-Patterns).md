@@ -50,4 +50,10 @@ The scores in this app are the negative log-probabilities of the gap pattern occ
 
 Based on the number of opportunities, the isomorphs with lower scores, less than about 12 here, are much more likely to just be coincidental. However, a few of these low score gap patterns become more likely to be real isomorphs in a way that is hard to quantify because they occur in similar positions in multiple messages.
 
+Using 1000 opportunities as an approximation (since otherwise it depends slightly on the length of the isomorph):
+For isomorphs with 2 repeated symbols and 2 occurrences, the chance of this happening randomly is about 1%.
+For isomorphs with 2 repeated symbols and 3 occurrences, the chance of this happening randomly is about 0.05%.
+For isomorphs with 2 repeated symbols and 4 occurrences, the chance of this happening randomly is about 0.001%.
+For isomorphs with 3 repeated symbols and 2 occurrences, the chance of this happening randomly is about 0.0001%.
+For isomorphs with 3 repeated symbols and 3 occurrences, the chance of this happening randomly is about 0.0000001%.
 
