@@ -1,1 +1,3 @@
 I guess I can include some basic info about how to work with permutations...
+
+Actually I might just use this page: [[Symmetric Group (All Permutations)]]
