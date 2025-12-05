@@ -9,3 +9,27 @@ In the [[isomorphic cipher hierarchy|Isomorphic Cipher Hierarchy]], the next gen
 Among group-ciphertext autokey ciphers, we can separate conceptually the classes of ciphers where the underlying group is commutative or non-commutative. Commutative GCTAK ciphers are [[chainable|Alphabet Chaining]], assuming you chain on a grid with dimension equal to the number of cyclic groups involved in the direct product. Non-commutative GCTAK ciphers demonstrate direct chaining conflicts if the [[isomorphs|Isomorphs (Gap Patterns)]] being chained have contexts which do not commute. However, GCTAK ciphers can still be solved by alphabet chaining, when restricted to non-conflicting chains, and they can also be attacked with [[graph chaining|Graph Chaining]].
 
 If you can identify the underlying group of the cipher, which is made easier by the fact that the number of elements of the group must be equal to the size of the ciphertext alphabet, then the structure of the group can be used to solve the puzzle, by keeping track of the current state over the course of the message, and using the current state to calculate the correct deltas between ciphertext symbols, which then reduces the puzzle to a [[simple substitution cipher|Simple Substitution Cipher]] over the deltas.
+
+Precise definition of the method:
+
+A GCTAK cipher consists of the following information: 
+- The plaintext alphabet $P$ 
+- The ciphertext alphabet $C$, which requires $|P| \leq |C|$
+- The state group $G$, which requires $|G| = |C|$, so the ciphertext alphabet is labeled by elements of $G$
+- The plaintext mapping p, a function which assigns an element of the state group to each plaintext letter, $p: P -> G$
+- The ciphertext mapping c, a function which uniquely assigns each element of the state group to a ciphertext symbol, $c: G -> C$
+- An initial state (optional, usually just the identity of the group)
+
+The encipherment updates the state cumulatively. If the current state is $g_i$, and the current PT letter is $a_i$, then the state update to get the next state $g_{i+1}$ acting by left multiplication is:
+
+$g_{i+1} = p(a_i) \circ g_i$
+
+And the CT output is:
+
+$c_i = c( p(a_i) \circ g_i )$
+
+(Equivalently, you can also act by right multiplication) Note that $g_0$ is the initial state.
+
+For the cipher to be well-behaved, the PT mapping must be injective, and the CT mapping must be bijective. (This state update and CT output is the same form as for [[GAK|Group Autokey (GAK)]] ciphers, just that the ciphertext mapping function $c$ is only surjective rather than bijective.)
+
+The plaintext alphabet must be smaller than the ciphertext alphabet in order to avoid doubles. If the two alphabets are the same, then there can be a special case where $p$ is the inverse of $c$, so that each plaintext letter acts by the same group element that is represented by a given ciphertext letter. (This seems like the best choice to use for creating small puzzles that are reasonable to solve by hand.)
