@@ -33,3 +33,8 @@ $c_i = c( p(a_i) \circ g_i )$
 For the cipher to be well-behaved, the PT mapping must be injective, and the CT mapping must be bijective. (This state update and CT output is the same form as for [[GAK|Group Autokey (GAK)]] ciphers, just that the ciphertext mapping function $c$ is only surjective rather than bijective.)
 
 The plaintext alphabet must be smaller than the ciphertext alphabet in order to avoid doubles. If the two alphabets are the same, then there can be a special case where $p$ is the inverse of $c$, so that each plaintext letter acts by the same group element that is represented by a given ciphertext letter. (This seems like the best choice to use for creating small puzzles that are reasonable to solve by hand.)
+
+There are some proofs of the key properties of these kinds of ciphers, which are proofs for the more general GAK case that apply to GCTAK as a special case:
+- [[Proof that GAK has perfect isomorphism]]
+- [[Proof that GAK is uniquely reversible]]
+- [[Proof that GAK can prevent doubles]]
