@@ -1,4 +1,4 @@
-Given a GAK cipher with group $G$, hidden subgroup $H$, plaintext alphabet $P$, ciphertext alphabet $C$, plaintext mapping function $p: P \to G$, and ciphertext mapping function $c: G \to C$, the state update and ciphertext output for plaintext letter $a_i \in P$ and state $g_i \in G$ are given by (assuming a left multiplication action):
+Given a [[GAK|Group Autokey (GAK)]] cipher with [[group|Groups]] $G$, [[hidden subgroup|Hidden State]] $H$, plaintext alphabet $P$, ciphertext alphabet $C$, plaintext mapping function $p: P \to G$, and ciphertext mapping function $c: G \to C$, the state update and ciphertext output for plaintext letter $a_i \in P$ and state $g_i \in G$ are given by (assuming a left multiplication action):
 
 $g_{i+1} = p(a_i) \circ g_i$
 
