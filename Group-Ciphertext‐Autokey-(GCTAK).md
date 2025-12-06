@@ -16,8 +16,8 @@ A GCTAK cipher consists of the following information:
 - The plaintext alphabet $P$ 
 - The ciphertext alphabet $C$, which requires $|P| \leq |C|$
 - The state group $G$, which requires $|G| = |C|$, so the ciphertext alphabet is labeled by elements of $G$
-- The plaintext mapping p, a function which assigns an element of the state group to each plaintext letter, $p: P -> G$
-- The ciphertext mapping c, a function which uniquely assigns each element of the state group to a ciphertext symbol, $c: G -> C$
+- The plaintext mapping p, a function which assigns an element of the state group to each plaintext letter, $p: P \to G$
+- The ciphertext mapping c, a function which uniquely assigns each element of the state group to a ciphertext symbol, $c: G \to C$
 - An initial state (optional, usually just the identity of the group)
 
 The encipherment updates the state cumulatively. If the current state is $g_i$, and the current PT letter is $a_i$, then the state update to get the next state $g_{i+1}$ acting by left multiplication is:
