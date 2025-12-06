@@ -15,8 +15,8 @@ A GAK cipher (with the left multiplication convention) consists of the following
 - The ciphertext alphabet $C$, which requires $|P| \leq |C|$
 - The state group $G$
 - A hidden subgroup $H < G$, where $H$ cannot be a normal subgroup 
-- The plaintext mapping p, a function which assigns an element of the state group to each plaintext letter, $p: P \to G$
-- The ciphertext mapping c, a function which assigns each element of the state group to a ciphertext symbol, $c: G \to C$, such that $c$ is constant on the right cosets of $H$ in $G$ ($H g$), meaning $c(h_1 g) = c(h_2 g)$ for all $h_1$ and $h_2$ in H.
+- The plaintext mapping $p$, a function which assigns an element of the state group to each plaintext letter, $p: P \to G$
+- The ciphertext mapping $c$, a function which assigns each element of the state group to a ciphertext symbol, $c: G \to C$, such that $c$ is constant on the right cosets of $H$ in $G$ ($H g$), meaning $c(h_1 g) = c(h_2 g)$ for all $h_1$ and $h_2$ in H.
 - An initial state (optional, usually just the identity of the group)
 
 The requirement of the ciphertext mapping to be constant on right cosets implies that the ciphertext alphabet is in correspondence with the right cosets, so the size of the ciphertext alphabet must be given by the formula:
