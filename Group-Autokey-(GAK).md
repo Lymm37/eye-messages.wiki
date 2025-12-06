@@ -33,4 +33,9 @@ $c_i = c( p(a_i) \circ g_i )$
 
 (Equivalently, you can also act by right multiplication, and $c$ will need to be constant on left cosets instead.) Note that $g_0$ is the initial state.
 
-For the cipher to be well-behaved, the PT mapping must be injective. The state update and CT output happens the same way as for GCTAK ciphers, except that for GCTAK ciphers, $c$ is bijective instead of just surjective. GCTAK is equivalent to using the trivial subgroup as the hidden subgroup. The plaintext alphabet must be smaller than the ciphertext alphabet in order to avoid doubles. Another requirement for the cipher to be reversible is that the PT mapping function $p$ cannot send more than one plaintext letter to the same coset.
+For the cipher to be well-behaved, the PT mapping must be injective. The state update and CT output happens the same way as for GCTAK ciphers, except that for GCTAK ciphers, $c$ is bijective instead of just surjective. GCTAK is equivalent to using the trivial subgroup as the hidden subgroup. The plaintext alphabet must be smaller than the ciphertext alphabet in order to avoid doubles. Another requirement for the cipher to be reversible is that the PT mapping function $p$ cannot send more than one plaintext letter to the same coset. Choosing an element from the identity coset will cause doubles, so don't do that if you want to avoid doubles.
+
+Choosing the PT and CT mapping functions in this way will ensure isomorphs, no doubles, and reversibility. Here are the proofs of these properties (which apply to GCTAK as well, since GCTAK is a special case of GAK):
+- [[Proof that GAK has perfect isomorphism]]
+- [[Proof that GAK is uniquely reversible]]
+- [[Proof that GAK can prevent doubles]]
