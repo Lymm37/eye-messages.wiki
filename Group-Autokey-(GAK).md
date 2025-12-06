@@ -7,3 +7,30 @@ For these reasons, GAK ciphers are a promising candidate for the eyes, and unlik
 Among GAK ciphers with 83 ciphertext symbols, there are only a few (irreducible) options, and some of these have already been ruled out. See [[The Transitivity Restriction (6 Groups for 83)]] for more information.
 
 A practical example implementation of GAK ciphers, which is also completely general, is a [[deck cipher|Deck Cipher]]. The reason deck ciphers are able to work as an implementation of any GAK cipher is because every group can be represented as a permutation group.
+
+Precise definition of the method:
+
+A GAK cipher (with the left multiplication convention) consists of the following information: 
+- The plaintext alphabet $P$ 
+- The ciphertext alphabet $C$, which requires $|P| \leq |C|$
+- The state group $G$
+- A hidden subgroup $H < G$, where $H$ cannot be a normal subgroup 
+- The plaintext mapping p, a function which assigns an element of the state group to each plaintext letter, $p: P -> G$
+- The ciphertext mapping c, a function which assigns each element of the state group to a ciphertext symbol, $c: G -> C$, such that $c$ is constant on the right cosets of $H$ in $G$ ($H g$), meaning $c(h_1 g) = c(h_2 g)$ for all $h_1$ and $h_2$ in H.
+- An initial state (optional, usually just the identity of the group)
+
+The requirement of the ciphertext mapping to be constant on right cosets implies that the ciphertext alphabet is in correspondence with the right cosets, so the size of the ciphertext alphabet must be given by the formula:
+
+$|C| = |G|/|H|$
+
+The encipherment updates the state cumulatively. If the current state is $g_i$, and the current PT letter is $a_i$, then the state update to get the next state $g_{i+1}$ acting by left multiplication is:
+
+$g_{i+1} = p(a_i) \circ g_i$
+
+And the CT output is:
+
+$c_i = c( p(a_i) \circ g_i )$
+
+(Equivalently, you can also act by right multiplication, and $c$ will need to be constant on left cosets instead.) Note that $g_0$ is the initial state.
+
+For the cipher to be well-behaved, the PT mapping must be injective. The state update and CT output happens the same way as for GCTAK ciphers, except that for GCTAK ciphers, $c$ is bijective instead of just surjective. GCTAK is equivalent to using the trivial subgroup as the hidden subgroup. The plaintext alphabet must be smaller than the ciphertext alphabet in order to avoid doubles. Another requirement for the cipher to be reversible is that the PT mapping function $p$ cannot send more than one plaintext letter to the same coset.
