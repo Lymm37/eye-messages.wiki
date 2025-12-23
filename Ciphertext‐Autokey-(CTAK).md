@@ -24,11 +24,11 @@ A CTAK cipher consists of the following information:
 
 The encipherment updates the state cumulatively. If the current state is $g_i$, and the current PT letter is $a_i$, then the state update to get the next state $g_{i+1}$ acting by addition mod $m$ is:
 
-$g_{i+1} = (g_i + p(a_i))%m$
+$g_{i+1} = (g_i + p(a_i)) \mod m$
 
 And the CT output is:
 
-$c_i = c( (g_i + p(a_i))%m )$
+$c_i = c( (g_i + p(a_i)) \mod m )$
 
 Another way to think of this which might be more intuitive for visualization is that you have a disk with $m$ equally spaced ciphertext symbols, initially pointing at one of them for the initial state, and at each step, you rotate the disk by a specific amount corresponding to the current plaintext letter to be encrypted, and output the ciphertext letter that the disk is pointing at. These cumulative rotations are what cause the cipher to be polyalphabetic; any given plaintext letter will encrypt to a different output depending on the current state of the disk. Additionally, if the disk moves in the same pattern from the same plaintext word being repeated, it will repeat CT symbols which are in the same relative positions to each other, resulting in an isomorph.
 
