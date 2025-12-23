@@ -5,6 +5,7 @@ The general idea is that this is supposed to be a wiki that explains the history
 By presenting this information as a wiki (rather than the monolithic 100+ page document it was on a course toward being), I hope you can browse and jump between pages as needed to understand the topics.
 
 Recommended starting points (though note these are still WIP):
+- [[Explanation of Progress]] for a "summary" of how we ended up needing to use group theory for this puzzle
 - [[Timeline]] for a historical overview of the progress points
 - [[Generation]] for how the eye messages are placed in the world, and a link to the tool to help find them in your game
 - [[Trigrams]] and [[Reading Orders]] if you still don't know how eyes translate into numbers
