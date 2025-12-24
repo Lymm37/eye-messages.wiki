@@ -32,10 +32,10 @@ Assuming that condition is met, here are the chances that a random triplet of is
 | $S_5$ | 120 | 94% |
 | $D_{26}$ | 26 | 69% |
 | $D_{52}$ | 52 | 69% |
-| $C_{26} \rtimes C_3$ | ? | 82% |
-| $C_{26} \rtimes C_4$ | ? | 87% |
-| $C_{26} \rtimes C_6$ | ? | 90% |
-| $C_{26} \rtimes C_{12} \cong AGL(1, 26)$ | ? | 92% |
+| $C_{26} \rtimes C_3$ | 78 | 82% |
+| $C_{26} \rtimes C_4$ | 104 | 87% |
+| $C_{26} \rtimes C_6$ | 156 | 90% |
+| $C_{26} \rtimes C_{12} \cong AGL(1, 26)$ | 312 | 92% |
 | $D_{166}$ | 166 | 74% |
 | $C_{83} \rtimes C_{41}$ | 3403 | 98.73% |
 | $C_{83} \rtimes C_{82} \cong AGL(1, 83)$ | 6806 | 98.78% |
