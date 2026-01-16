@@ -44,6 +44,8 @@ Some isomorphs listed may be false positives. Ones with fewer repeats are more l
 
 Research into which types of ciphers are capable of producing isomorphs resulted in the [[isomorphic cipher hierarchy|Isomorphic Cipher Hierarchy]].
 
+Ciphers which consistently produce isomorphs can usually be solved with some form of [[alphabet chaining|Alphabet Chaining]]. However, for the more complicated ciphers, this stops being effective because we currently ~~lack a GAK attack~~ don't know any way to take deltas in [[group autokey|Group Autokey (GAK)]] ciphers with [[hidden states|Hidden State]].
+
 When text is not isomorphic, and the cipher mechanism is one that consistently produces isomorphs, we can say that the underlying plaintext definitely differs somewhere in that range. These non-isomorphic sections showing differing plaintext are called [[allomorphs|Allomorphs]].
 
 For an interactive viewer of isomorphs in the eyes (or in ciphertext you copy in), Tomster12 made this useful web app: [Isomorph Viewer](https://tomster12.github.io/isomorph-viewer/). 
