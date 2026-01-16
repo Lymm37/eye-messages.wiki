@@ -44,16 +44,18 @@ Some isomorphs listed may be false positives. Ones with fewer repeats are more l
 
 Research into which types of ciphers are capable of producing isomorphs resulted in the [[isomorphic cipher hierarchy|Isomorphic Cipher Hierarchy]].
 
+When text is not isomorphic, and the cipher mechanism is one that consistently produces isomorphs, we can say that the underlying plaintext definitely differs somewhere in that range. These non-isomorphic sections showing differing plaintext are called [[allomorphs|Allomorphs]].
+
 For an interactive viewer of isomorphs in the eyes (or in ciphertext you copy in), Tomster12 made this useful web app: [Isomorph Viewer](https://tomster12.github.io/isomorph-viewer/). 
 
-The scores in this app are the negative log-probabilities of the gap pattern occurring in a sequence of its length times the number of occurrences of the pattern. This means that a score of 34 means a probability of around 10^-34. However, these scores look at the pattern in isolation, and the probability becomes higher when considering the number of opportunities for the pattern to occur across the entire ciphertext.
+The scores in this app are the negative log-probabilities of the gap pattern occurring in random data, based on the number of occurrences, number of internal repeats in the gap pattern, and how long the isomorph is (which determines how many opportunities it has to appear in this amount of ciphertext). For example, the top score of 28 means a 10^-28 probability that this could happen by chance.
 
-Based on the number of opportunities, the isomorphs with lower scores, less than about 12 here, are much more likely to just be coincidental. However, a few of these low score gap patterns become more likely to be real isomorphs in a way that is hard to quantify because they occur in similar positions in multiple messages.
+Based on the number of opportunities, the isomorphs with very low scores are much more likely to just be coincidental. However, a few of these low score gap patterns become more likely to be real isomorphs in a way that is hard to quantify because they occur in similar positions in multiple messages.
 
 Using 1000 opportunities as an approximation (since otherwise it depends slightly on the length of the isomorph):
-For isomorphs with 2 repeated symbols and 2 occurrences, the chance of this happening randomly is about 1%.
-For isomorphs with 2 repeated symbols and 3 occurrences, the chance of this happening randomly is about 0.05%.
-For isomorphs with 2 repeated symbols and 4 occurrences, the chance of this happening randomly is about 0.001%.
-For isomorphs with 3 repeated symbols and 2 occurrences, the chance of this happening randomly is about 0.0001%.
-For isomorphs with 3 repeated symbols and 3 occurrences, the chance of this happening randomly is about 0.0000001%.
+- For isomorphs with 2 repeated symbols and 2 occurrences, the chance of this happening randomly is about 1%.
+- For isomorphs with 2 repeated symbols and 3 occurrences, the chance of this happening randomly is about 0.05%.
+- For isomorphs with 2 repeated symbols and 4 occurrences, the chance of this happening randomly is about 0.001%.
+- For isomorphs with 3 repeated symbols and 2 occurrences, the chance of this happening randomly is about 0.0001%.
+- For isomorphs with 3 repeated symbols and 3 occurrences, the chance of this happening randomly is about 0.0000001%.
 
