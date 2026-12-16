@@ -271,7 +271,7 @@ December 10, 2026
 - Naugam: Defined "memory queue" idea which offers an alternative explanation for the funny-looking obstacle sync pattern
 
 December 13, 2026
-- chaseBrower: Found a seed 234899046 that when used with the Noita PRNG produced the initial deck order with the first trigram values in order at the end of the deck
+- chaseBrower: Found a seed 234899046 using AI that when used with the Noita PRNG produced the initial deck order with the first trigram values in order at the end of the deck
 
 December 15, 2026
 - Gus: Solved the eyes with AI using the community results as a starting point. In the end, the eyes used an XGAK cipher with a relatively simple set of shuffle rules, with an initial deck order based on the seed found by chaseBrower.
