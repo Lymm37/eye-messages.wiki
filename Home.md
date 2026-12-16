@@ -1,3 +1,9 @@
+The eyes have been solved, so most of this is out of date now. But at least the research we did was on the right track!
+
+See here for more details of the solution method: [https://github.com/Amon0x/noita-eyes](https://github.com/Amon0x/noita-eyes)
+
+----
+
 This is a work in progress, I still have a lot to add. So far I've just been filling out the pages I expect to have, though not all of them will have equally long explanations.
 
 The general idea is that this is supposed to be a wiki that explains the history and progress on the eye messages, while also being a more general reference for the group-based ciphers that have been invented along the way and have an extremely rich space of possibilities for interesting puzzles. Because of this, there is some information here which is not really related to the eyes at all and is just to help explain what groups and permutations are, since I know it's not a commonly taught topic. Even for me, the extent of my formal education in group theory was maybe a couple of college courses.
