@@ -123,6 +123,9 @@ June 15, 2023:
 June 29, 2023
 - Silmä-introduction post added (to help newcomers)
 
+September 7, 2023
+- Lymm: First started thinking about deck ciphers that could produce isomorphs
+
 October 2, 2023
 - Lymm: Earthquake gears (example of cipher with imperfect isomorphs)
 
@@ -140,6 +143,9 @@ April 9, 2024
 
 April 11, 2024
 - Lymm: Started testing using a non-commutative group CTAK cipher to explain chaining conflicts 
+
+April 18, 2024
+- gonzo: Ideas about deck-based ciphers involving the 26-trigram wide rows and 26 cards per color in a standard deck
 
 April 23, 2024
 - simplesmiler: Proved the eyes can't be dihedral (and foreshadowed that if they're the full symmetric group then we're screwed), also first discussion of the question of whether the eyes are perfectly isomorphic
@@ -176,6 +182,9 @@ June 16, 2025
 
 June 23, 2025
 - Lymm: Detailed proof of why a dihedral group structure doesn't fit for the eyes
+
+July 5, 2025
+- Naugam: Ran calculations on a wide variety of deck ciphers with different kinds of simple shuffle and output rules, finding how the statistics varied depending on the settings.
 
 July 22, 2025
 - Lymm: Mentioned that the eyes can be narrowed down to 6 transitive groups acting on 83 points, with cyclic immediately ruled out.
@@ -255,8 +264,14 @@ October 31, 2026
 November 28, 2026
 - Lymm and UFFFD: Gave a name to the idea of XGAK with a small number of distinct shuffles with categories of letters sharing some shuffles. "n-class XGAK" for n classes of letters, n distinct shuffles distributed across the alphabet. For example, digits sharing a shuffle, vowels vs consonants, even vs odd letters, keyword vs non-keyword letters. The initial shared sections after a differing first trigram are easily explained if all digits are in a letter class.
 
+December 5, 2026
+- oculo: Solved the eyes in secret using AI, but didn't reveal the solution
+
 December 10, 2026
 - Naugam: Defined "memory queue" idea which offers an alternative explanation for the funny-looking obstacle sync pattern
 
+December 13, 2026
+- chaseBrower: Found a seed 234899046 that when used with the Noita PRNG produced the initial deck order with the first trigram values in order at the end of the deck
+
 December 15, 2026
-- Gus, chaseBrower, oculo: Solved the eyes with AI using the community results as a starting point. In the end, the eyes used an XGAK cipher with a relatively simple set of shuffle rules, with an initial deck order based on PRNG.
+- Gus: Solved the eyes with AI using the community results as a starting point. In the end, the eyes used an XGAK cipher with a relatively simple set of shuffle rules, with an initial deck order based on the seed found by chaseBrower.
