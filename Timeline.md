@@ -70,7 +70,7 @@ September 14, 2021
 - Lymm: Gap patterns first observed
 
 September 17, 2021
-- Lymm:  Alignments and Gap Patterns document
+- Lymm: Alignments and Gap Patterns document
 
 October 9, 2021
 - Pyry: First discussion of permutation-based ciphers
@@ -194,13 +194,19 @@ July 23, 2025
 
 July 31, 2025
 - Lymm: Measured length of shared sections depending on number of swaps, concluding that the number of swaps needs to be small for the long shared sections we observe 
-- simplesmiler: First observation of allomorphs, no name given to them yet, but inference that XGAK could have less visible plaintext differences
+- simplesmiler: First observation of allomorphs, no name given to them yet
 
 September 7, 2025
 - Lymm: Proof that non-associativity breaks perfect isomorphism
 
+September 10, 2025
+- simplesmiler: First demonstration of a perfectly isomorphic cipher outside of GAK (an example of XGAK, though we hadn't named it yet)
+
 October 3, 2025
 - Lymm: Concluded that shared sections require a base permutation with some small number of swaps applied to each PTA letter
+
+November 3, 2025
+- Lymm: Defined XGAK as "an extension of GAK" that can output at any plaintext-based index rather than just using the top of the deck like GAK, based on simplesmiler's exploration of the idea
 
 November 10, 2025
 - Crabmaster: Animation showing trigram values (helpful for newcomers hopefully)
